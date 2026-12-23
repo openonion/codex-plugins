@@ -1,0 +1,35 @@
+{
+  "name": "rem",
+  "version": "0.1.0",
+  "description": "Search a local notebook of people, projects and decisions with sources. REM collection and upkeep are experimental.",
+  "author": {
+    "name": "OpenOnion",
+    "url": "https://docs.connectonion.com"
+  },
+  "homepage": "https://rem.openonion.ai",
+  "repository": "https://github.com/openonion/codex-plugins",
+  "license": "MIT",
+  "keywords": [
+    "rem",
+    "connectonion",
+    "memory",
+    "projects",
+    "decisions"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "REM",
+    "shortDescription": "Search a local notebook of people, projects and decisions with sources",
+    "longDescription": "Search a local notebook of people, projects and decisions with sources. REM collection and upkeep are experimental. Requires local access to the ConnectOnion CLI.",
+    "developerName": "OpenOnion",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://rem.openonion.ai",
+    "defaultPrompt": [
+      "Find our last project decision in REM and cite its sources."
+    ]
+  }
+}

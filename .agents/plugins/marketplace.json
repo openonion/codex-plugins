@@ -1,0 +1,44 @@
+{
+  "name": "openonion",
+  "interface": {
+    "displayName": "OpenOnion"
+  },
+  "plugins": [
+    {
+      "name": "connectonion",
+      "source": {
+        "source": "local",
+        "path": "./plugins/connectonion"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "rem",
+      "source": {
+        "source": "local",
+        "path": "./plugins/rem"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "handoff",
+      "source": {
+        "source": "local",
+        "path": "./plugins/handoff"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
